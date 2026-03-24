@@ -1,0 +1,33 @@
+name: elderly_monitor
+description: IoT Elderly Monitoring App
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^0.13.6
+  vibration: ^2.1.0
+  audioplayers: ^5.2.0
+  firebase_core: ^2.25.4
+  firebase_messaging: ^14.7.10
+  mqtt_client: ^10.0.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/alarm.mp3

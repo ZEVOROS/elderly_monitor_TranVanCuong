@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404518932036",
+    "project_id": "elderly-monitor-8d403",
+    "storage_bucket": "elderly-monitor-8d403.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404518932036:android:af963c8f4cdce6defa3611",
+        "android_client_info": {
+          "package_name": "com.example.elderly_monitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2h6eLD9eAjHXCpgD3tTvmZpC8TJfGbnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
